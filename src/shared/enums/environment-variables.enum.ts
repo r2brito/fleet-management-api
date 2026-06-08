@@ -1,0 +1,9 @@
+export enum EnvironmentVariablesEnum {
+  NODE_ENV = 'NODE_ENV',
+  PORT = 'APP_PORT',
+  APP_NAME = 'APP_NAME',
+  APP_VERSION = 'APP_VERSION',
+  ENABLE_CORS = 'ENABLE_CORS',
+  ENABLE_DOCS = 'ENABLE_DOCS',
+  ALLOWED_ORIGINS = 'ALLOWED_ORIGINS',
+}

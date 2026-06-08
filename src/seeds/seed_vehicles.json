@@ -1,0 +1,42 @@
+[
+  {
+    "licensePlate": "ABC1D23",
+    "chassis": "9BWZZZ377VT004251",
+    "renavam": "12345678901",
+    "year": 2024,
+    "brandName": "Toyota",
+    "modelName": "Corolla"
+  },
+  {
+    "licensePlate": "DEF4G56",
+    "chassis": "93HGD8745TY123456",
+    "renavam": "23456789012",
+    "year": 2023,
+    "brandName": "Honda",
+    "modelName": "Civic"
+  },
+  {
+    "licensePlate": "GHI7J89",
+    "chassis": "9BWDB45U6ET123789",
+    "renavam": "34567890123",
+    "year": 2022,
+    "brandName": "Volkswagen",
+    "modelName": "Gol"
+  },
+  {
+    "licensePlate": "JKL0M12",
+    "chassis": "8AFAR22N5CJ123456",
+    "renavam": "45678901234",
+    "year": 2024,
+    "brandName": "Ford",
+    "modelName": "Ranger"
+  },
+  {
+    "licensePlate": "MNO3P45",
+    "chassis": "9BGKS48B0GG123789",
+    "renavam": "56789012345",
+    "year": 2023,
+    "brandName": "Chevrolet",
+    "modelName": "Onix"
+  }
+]
